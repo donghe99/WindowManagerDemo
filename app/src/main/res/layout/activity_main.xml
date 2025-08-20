@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <Button
+        android:id="@+id/btnFoldingFeature"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="折叠屏检测示例" />
+
+    <Button
+        android:id="@+id/btnSplitScreen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="分屏检测示例" />
+
+    <Button
+        android:id="@+id/btnWindowLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="窗口变化监听示例" />
+
+    <Button
+        android:id="@+id/btnResponsiveLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="响应式布局示例" />
+
+    <Button
+        android:id="@+id/btnFloatingWindow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="悬浮窗适配折叠屏示例" />
+
+    <Button
+        android:id="@+id/btnFoldScreenCase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="折叠屏场景演示" />
+
+    <Button
+        android:id="@+id/btnMultiWindowCase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="分屏/多窗口场景演示" />
+
+    <Button
+        android:id="@+id/btnFreeFormCase"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="自由窗口场景演示" />
+
+</LinearLayout>
